@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Export & Supply | DAMANKO FARMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>DAMANKO FARMS</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="export.html">Export & Supply</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Export & Supply Capability</h2>
+    <ul>
+        <li>Bulk supply available (metric tons)</li>
+        <li>Suitable for export markets</li>
+        <li>Standard packaging (bags / bulk)</li>
+        <li>Competitive pricing for large orders</li>
+        <li>Ready to work with buyers’ agents and freight forwarders</li>
+    </ul>
+
+    <p>
+        Buyers are encouraged to specify product, quantity, and destination
+        when making inquiries.
+    </p>
+</div>
+
+<footer>
+    © DAMANKO FARMS – Ghana
+</footer>
+
+</body>
+</html>

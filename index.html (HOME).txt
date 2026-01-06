@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DAMANKO FARMS | Bulk Agricultural Supplier Ghana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>DAMANKO FARMS</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="export.html">Export & Supply</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Bulk Agricultural Commodity Supplier from Ghana</h2>
+    <p>
+        DAMANKO FARMS is a Ghana-based agricultural supplier specializing in the bulk
+        supply of sesame seeds, soya beans, and shea nuts for export and wholesale markets.
+        We source directly from trusted farming communities to deliver export-grade commodities
+        to international buyers.
+    </p>
+
+    <ul>
+        <li>Ghana origin</li>
+        <li>Bulk quantities available</li>
+        <li>Export-focused sourcing</li>
+    </ul>
+
+    <p><strong>We work with serious buyers, importers, and trade partners.</strong></p>
+</div>
+
+<footer>
+    © DAMANKO FARMS – Ghana | Bulk Agricultural Export Supplier
+</footer>
+
+</body>
+</html>

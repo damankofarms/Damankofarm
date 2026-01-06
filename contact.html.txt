@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us | DAMANKO FARMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>DAMANKO FARMS</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="export.html">Export & Supply</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Contact DAMANKO FARMS</h2>
+
+    <p>
+        For bulk orders, export inquiries, or partnerships:
+    </p>
+
+    <p>
+        📧 <strong>Email:</strong> damankofarms@gmail.com<br>
+        📱 <strong>WhatsApp:</strong> +233 24 249 0700
+    </p>
+
+    <p>
+        Please include:
+        <ul>
+            <li>Product</li>
+            <li>Quantity</li>
+            <li>Destination country</li>
+        </ul>
+    </p>
+</div>
+
+<footer>
+    © DAMANKO FARMS – Ghana
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products | DAMANKO FARMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>DAMANKO FARMS</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="export.html">Export & Supply</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Our Products</h2>
+
+    <h3>Sesame Seeds (Ghana Origin)</h3>
+    <p>
+        Natural sesame seeds suitable for food processing and oil extraction.
+        Supplied in bulk quantities and properly cleaned for export.
+    </p>
+
+    <h3>Soya Beans (Ghana Origin)</h3>
+    <p>
+        Well-dried, quality soya beans suitable for animal feed, oil processing,
+        and industrial use. Available in bulk.
+    </p>
+
+    <h3>Shea Nuts (Northern Ghana)</h3>
+    <p>
+        Naturally sourced shea nuts ideal for cosmetic and industrial processing.
+        Supplied in large quantities for export.
+    </p>
+</div>
+
+<footer>
+    © DAMANKO FARMS – Ghana
+</footer>
+
+</body>
+</html>

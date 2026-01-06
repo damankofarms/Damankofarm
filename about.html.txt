@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us | DAMANKO FARMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>DAMANKO FARMS</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="export.html">Export & Supply</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>About DAMANKO FARMS</h2>
+    <p>
+        DAMANKO FARMS connects Ghana’s agricultural potential to global markets.
+        We work closely with farmers and aggregators to ensure proper sourcing,
+        drying, handling, and consistency required for bulk trade.
+    </p>
+
+    <p>
+        Our focus is on long-term partnerships, reliable supply, and competitive
+        pricing for export buyers.
+    </p>
+</div>
+
+<footer>
+    © DAMANKO FARMS – Ghana
+</footer>
+
+</body>
+</html>
